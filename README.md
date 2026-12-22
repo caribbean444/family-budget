@@ -39,7 +39,7 @@ python -m uvicorn app.main:app --reload
 <summary><strong>Windows · PowerShell</strong></summary>
 
 ```powershell
-py -3.12 -m venv .venv
+python -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
 .venv\Scripts\python.exe -m alembic upgrade head
 .venv\Scripts\python.exe -m uvicorn app.main:app --reload
